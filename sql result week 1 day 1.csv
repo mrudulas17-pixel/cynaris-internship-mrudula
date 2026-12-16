@@ -1,0 +1,11 @@
+sale_id,customer_name,product_name,quantity,unit_price,total_amount
+101,Ananya Rao,Laptop,1,55000.0,55000.0
+102,Rahul Kumar,Wireless Mouse,2,750.0,1500.0
+103,Sneha Shetty,Office Chair,1,6500.0,6500.0
+104,Arjun Nair,Keyboard,1,1200.0,1200.0
+105,Ananya Rao,Monitor,2,12000.0,24000.0
+106,Priya Das,Desk,1,8500.0,8500.0
+107,Kiran Patel,Laptop Stand,3,900.0,2700.0
+108,Rahul Kumar,Headphones,1,2500.0,2500.0
+109,Sneha Shetty,Notebook,5,80.0,400.0
+110,Arjun Nair,Webcam,1,3200.0,3200.0
