@@ -1,0 +1,506 @@
+Order_ID,Order_Date,Customer_Age,Region,Product_Category,Sales_Channel,Quantity,Unit_Price,Discount_Pct,Customer_Rating,Payment_Method,Order_Status
+ORD1358,2025-12-24,60.0,North,Electronics,Store,2,1396.53,0.0,3.0,Debit Card,Pending
+ORD1338,2025-12-04,33.0,North,Furniture,Online,6,2829.31,10.0,2.5,Debit Card,Delivered
+ORD1328,2025-11-24,19.0,West,Electronics,Phone,2,4254.4,10.0,1.8,UPI,Returned
+ORD1014,2025-01-14,54.0,West,Furniture,Online,7,4748.36,0.0,2.8,Cash,Returned
+ORD1419,2026-02-23,32.0,South,Groceries,Store,3,347.63,0.0,1.3,Debit Card,Returned
+ORD1404,2026-02-08,64.0,West,Furniture,Online,4,761.69,0.0,4.6,Debit Card,Returned
+ORD1480,2026-04-25,23.0,East,Furniture,Phone,1,2042.54,0.0,4.8,Debit Card,Pending
+ORD1174,2025-06-23,52.0,,Electronics,Phone,6,1993.07,0.0,1.6,Credit Card,Pending
+ORD1066,2025-03-07,33.0,North,Furniture,Store,4,3434.05,5.0,4.7,Debit Card,Pending
+ORD1467,2026-04-12,25.0,East,Clothing,Store,3,1750.6,15.0,4.3,UPI,Returned
+ORD1389,2026-01-24,60.0,North,Groceries,Online,7,1304.79,0.0,4.0,Credit Card,Pending
+ORD1228,2025-08-16,,North,Groceries,Store,7,4974.59,10.0,1.3,Cash,Delivered
+ORD1443,2026-03-19,24.0,West,Groceries,Phone,1,1308.95,20.0,1.8,Cash,Delivered
+ORD1110,2025-04-20,51.0,West,Electronics,Online,2,900.62,15.0,1.7,Credit Card,
+ORD1257,2025-09-14,50.0,East,Electronics,Store,6,3709.21,15.0,4.6,UPI,Delivered
+ORD1473,2026-04-18,38.0,South,Furniture,Phone,3,3588.4,0.0,3.9,Cash,Pending
+ORD1302,2025-10-29,57.0,South,Furniture,Store,2,2250.23,10.0,4.0,Cash,Pending
+ORD1304,2025-10-31,61.0,West,Groceries,Online,7,1909.44,,2.9,Credit Card,Returned
+ORD1033,2025-02-02,22.0,North,Clothing,Phone,1,85000.0,0.0,2.4,Credit Card,Pending
+ORD1295,2025-10-22,44.0,South,Groceries,Store,6,2390.67,20.0,2.2,Cash,Pending
+ORD1477,2026-04-22,58.0,North,Furniture,Phone,4,1806.55,15.0,1.6,Credit Card,Returned
+ORD1051,2025-02-20,54.0,West,Clothing,Online,2,1151.24,10.0,5.0,Credit Card,Pending
+ORD1203,2025-07-22,41.0,North,Groceries,Phone,1,4334.27,5.0,4.6,Cash,Delivered
+ORD1246,2025-09-03,22.0,South,Groceries,Phone,6,3225.89,20.0,1.8,UPI,Delivered
+ORD1148,2025-05-28,29.0,East,Groceries,Store,7,4587.15,15.0,5.0,Cash,Returned
+ORD1417,2026-02-21,64.0,East,Clothing,Online,5,4257.07,0.0,1.9,Credit Card,Delivered
+ORD1307,2025-11-03,32.0,East,Furniture,Online,3,4657.02,0.0,3.1,Credit Card,Pending
+ORD1076,2025-03-17,40.0,South,Electronics,Online,3,4405.94,15.0,3.1,Credit Card,Pending
+ORD1214,2025-08-02,39.0,West,Groceries,Phone,1,1671.6,5.0,2.9,Debit Card,Pending
+ORD1290,2025-10-17,40.0,North,Clothing,Phone,3,2296.38,5.0,2.2,Credit Card,Returned
+ORD1362,2025-12-28,60.0,West,Electronics,Online,6,3901.38,15.0,1.2,Cash,Pending
+ORD1301,2025-10-28,35.0,North,Groceries,Online,2,741.36,20.0,4.8,UPI,Delivered
+ORD1090,2025-03-31,57.0,West,Electronics,Online,1,,20.0,2.9,Debit Card,Returned
+ORD1456,2026-04-01,44.0,East,Electronics,Store,4,4934.48,20.0,3.2,UPI,Returned
+ORD1269,2025-09-26,47.0,North,Groceries,Online,1,856.67,20.0,3.9,Debit Card,Pending
+ORD1119,2025-04-29,29.0,North,Clothing,Online,4,1023.52,10.0,1.4,Cash,Returned
+ORD1498,2026-05-13,35.0,South,Groceries,Phone,7,2704.9,20.0,1.8,Credit Card,Returned
+ORD1451,2026-03-27,64.0,North,Furniture,Phone,6,4597.51,5.0,3.6,Credit Card,Pending
+ORD1320,2025-11-16,54.0,West,Furniture,Online,6,2522.14,20.0,4.7,UPI,Pending
+ORD1241,2025-08-29,24.0,West,Clothing,Store,2,395.62,5.0,2.2,Credit Card,Returned
+ORD1091,2025-04-01,38.0,West,grocery,Phone,7,595.42,0.0,2.4,Cash,Delivered
+ORD1377,2026-01-12,53.0,East,Groceries,Online,6,1920.56,15.0,4.5,UPI,Returned
+ORD1139,2025-05-19,34.0,West,Clothing,Online,4,4524.65,0.0,4.1,UPI,Delivered
+ORD1102,2025-04-12,27.0,West,Furniture,Phone,5,4204.81,15.0,1.5,Debit Card,return
+ORD1460,2026-04-05,23.0,South,Clothing,Online,1,1491.85,5.0,3.1,Cash,Returned
+ORD1430,2026-03-06,52.0,East,Groceries,Phone,2,2684.54,15.0,4.0,Cash,Delivered
+ORD1314,2025-11-10,31.0,South,Groceries,Store,1,4552.18,10.0,1.7,Credit Card,Returned
+ORD1360,2025-12-26,53.0,West,Furniture,Phone,2,2219.33,10.0,1.6,Credit Card,Returned
+ORD1156,2025-06-05,49.0,East,Clothing,Online,4,1501.63,10.0,4.4,Cash,Delivered
+ORD1368,2026-01-03,33.0,West,Furniture,Phone,2,2898.72,20.0,2.7,Debit Card,Returned
+ORD1297,2025-10-24,58.0,West,Furniture,Phone,2,1280.54,15.0,3.9,UPI,Returned
+ORD1272,2025-09-29,19.0,West,Electronics,Store,3,2694.02,5.0,3.4,Credit Card,Delivered
+ORD1411,2026-02-15,26.0,West,Electronics,Online,4,893.51,5.0,3.7,UPI,Delivered
+ORD1365,2025-12-31,23.0,West,Clothing,Phone,6,4192.12,15.0,3.7,Credit Card,Returned
+ORD1437,2026-03-13,45.0,North,Furniture,Store,5,2564.09,10.0,3.4,Credit Card,Delivered
+ORD1359,2025-12-25,22.0,East,Electronics,Store,5,2206.79,5.0,5.0,UPI,Pending
+ORD1116,2025-04-26,45.0,,,On-line,2,,10.0,4.7,Credit Card,Returned
+ORD1465,2026-04-10,18.0,West,Groceries,Phone,4,1576.47,0.0,1.9,UPI,Returned
+ORD1052,2025-02-21,27.0,South,Furniture,Phone,3,2857.09,10.0,1.1,UPI,Pending
+ORD1271,2025-09-28,32.0,East,Furniture,Store,3,1527.51,10.0,3.5,UPI,Delivered
+ORD1495,2026-05-10,31.0,East,Furniture,Phone,3,3579.08,10.0,4.5,Cash,Delivered
+ORD1264,2025-09-21,62.0,West,Groceries,Store,4,3761.62,15.0,1.4,Credit Card,Delivered
+ORD1061,2025-03-02,62.0,East,Groceries,Online,7,2023.18,0.0,4.8,Debit Card,Pending
+ORD1341,2025-12-07,48.0,South,Clothing,Store,3,1056.41,20.0,1.7,Credit Card,Returned
+ORD1165,2025-06-14,38.0,East,Clothing,Store,7,721.98,10.0,4.5,Credit Card,Pending
+ORD1205,2025-07-24,39.0,North,Clothing,Phone,4,1804.71,20.0,2.3,Debit Card,Delivered
+ORD1421,2026-02-25,62.0,West,Groceries,Store,2,1598.42,20.0,1.5,Cash,Delivered
+ORD1133,2025-05-13,22.0,South,Groceries,Online,4,2719.54,0.0,5.0,Credit Card,Pending
+ORD1323,2025-11-19,47.0,North,Clothing,Online,3,2805.6,10.0,2.6,Debit Card,Returned
+ORD1309,2025-11-05,33.0,South,Furniture,Online,3,3250.69,10.0,3.4,UPI,Pending
+ORD1083,2025-03-24,25.0,North,Groceries,Store,3,2728.79,5.0,3.7,UPI,Returned
+ORD1441,2026-03-17,64.0,East,Groceries,Online,3,3955.77,10.0,5.0,Debit Card,Delivered
+ORD1355,2025-12-21,64.0,South,Electronics,Online,3,1252.76,10.0,2.7,Cash,Pending
+ORD1238,2025-08-26,38.0,South,Electronics,Online,2,2398.12,10.0,2.3,Cash,Returned
+ORD1169,2025-06-18,34.0,West,Groceries,Store,7,4504.72,10.0,2.3,Credit Card,Returned
+ORD1472,2026-04-17,56.0,South,Clothing,Phone,1,1178.77,20.0,4.5,Credit Card,
+ORD1031,2025-01-31,39.0,East,Furniture,Online,4,1857.5,5.0,1.1,Credit Card,Pending
+ORD1023,2025-01-23,26.0,North,Groceries,Online,5,2047.87,20.0,1.1,Debit Card, delivered 
+ORD1345,2025-12-11,61.0,North,Electronics,Phone,5,4187.19,20.0,3.9,Credit Card,Returned
+ORD1032,2025-02-01,28.0,North,,Online,2,2102.48,0.0,,Cash,Returned
+ORD1454,2026-03-30,19.0,South,Electronics,Store,4,,10.0,4.2,,Pending
+ORD1053,2025-02-22,35.0,West,Clothing,Store,3,3802.14,20.0,2.8,Cash,Pending
+ORD1481,2026-04-26,31.0,East,Electronics,Store,5,4731.23,10.0,3.0,Cash,Pending
+ORD1373,2026-01-08,37.0,North,Furniture,Store,1,,20.0,2.2,Credit Card,Returned
+ORD1244,2025-09-01,49.0,South,Furniture,Online,1,3930.61,10.0,2.0,Cash,Pending
+ORD1237,2025-08-25,49.0,,Electronics,Store,2,4908.8,5.0,1.5,Debit Card,Delivered
+ORD1057,2025-02-26,44.0,,Furniture,Phone,6,3027.23,15.0,4.9,Cash,Delivered
+ORD1364,2025-12-30,60.0,West,Electronics,Store,1,1953.76,15.0,4.5,Cash,Delivered
+ORD1003,2025-01-03,49.0,West,Clothing,Online,3,665.1,5.0,4.8,Debit Card,Delivered
+ORD1059,2025-02-28,53.0,West,Furniture,Phone,3,357.62,0.0,1.5,Credit Card,Pending
+ORD1369,2026-01-04,19.0,,Groceries,Online,2,4970.98,5.0,2.5,Debit Card,Returned
+ORD1229,2025-08-17,44.0,South,Electronics,Store,3,2482.78,5.0,1.2,UPI,Pending
+ORD1262,2025-09-19,26.0,East,Groceries,Store,7,1073.06,10.0,4.9,UPI,Delivered
+ORD1207,2025-07-26,54.0,North,Clothing,Phone,1,1207.05,0.0,3.9,Debit Card,Pending
+ORD1075,2025-03-16,50.0,North,Furniture,Online,5,1720.51,,2.6,UPI,Returned
+ORD1400,2026-02-04,32.0,East,Furniture,Store,6,95000.0,20.0,3.2,Cash,Returned
+ORD1303,2025-10-30,18.0,East,Clothing,Store,4,1584.53,20.0,2.9,UPI,Pending
+ORD1414,2026-02-18,24.0,West,Groceries,Phone,5,1133.58,10.0,3.1,Cash,Delivered
+ORD1409,2026-02-13,62.0,South,Electronics,Online,4,2056.06,0.0,2.3,Debit Card,Returned
+ORD1081,2025-03-22,63.0,North,Groceries,Online,6,3897.05,20.0,2.6,Credit Card,Pending
+ORD1452,2026-03-28,62.0,South,Electronics,Store,7,4922.51,5.0,3.9,,Returned
+ORD1027,2025-01-27,37.0,West,Electronics,Online,5,1046.72,0.0,4.2,Credit Card,
+ORD1356,2025-12-22,65.0,West,Furniture,Phone,3,1453.42,15.0,,Cash,Pending
+ORD1461,2026-04-06,52.0,North,Groceries,Phone,3,3960.18,20.0,4.5,Cash,Delivered
+ORD1121,2025-05-01,39.0,South,Electronics,Online,6,574.37,20.0,2.1,,Delivered
+ORD1347,2025-12-13,65.0,North,Groceries,Store,3,1040.41,15.0,4.5,Credit Card,Delivered
+ORD1458,2026-04-03,48.0,East,Furniture,Store,7,2120.64,15.0,1.4,Credit Card,Returned
+ORD1160,2025-06-09,55.0,South,Furniture,Online,3,3568.44,10.0,1.2,Cash,Returned
+ORD1250,2025-09-07,19.0,North,Groceries,Phone,3,3346.4,20.0,2.4,Debit Card,Delivered
+ORD1051,2025-02-20,54.0,West,Clothing,Online,2,1151.24,10.0,5.0,Credit Card,Pending
+ORD1379,2026-01-14,36.0,East,Clothing,Phone,7,1057.93,0.0,1.5,Credit Card,Pending
+ORD1294,2025-10-21,33.0,West,Electronics,Online,6,964.14,15.0,2.2,Debit Card,Returned
+ORD1015,2025-01-15,52.0,West,Clothing,Online,5,2926.62,5.0,2.7,Debit Card,Pending
+ORD1329,2025-11-25,24.0,West,Clothing,Store,1,4974.64,15.0,3.3,UPI,Delivered
+ORD1490,2026-05-05,47.0,West,Clothing,Phone,3,3918.42,10.0,3.4,Credit Card,Pending
+ORD1115,2025-04-25,42.0,East,Electronics,Online,6,2362.46,,1.1,UPI,Pending
+ORD1146,2025-05-26,58.0,South,Furniture,Online,4,863.21,10.0,4.7,Cash,Delivered
+ORD1004,2025-01-04,39.0,West,Groceries,Online,4,3135.89,5.0,,Debit Card,Returned
+ORD1448,2026-03-24,63.0,North,Groceries,Phone,5,3996.64,5.0,2.6,Credit Card,Returned
+ORD1060,2025-03-01,50.0,West,Furniture,Phone,3,4733.05,10.0,1.2,Debit Card,PENDING
+ORD1423,2026-02-27,54.0,South,Clothing,Phone,1,3823.84,,4.1,,Pending
+ORD1166,2025-06-15,,East,Electronics,Store,7,3999.36,10.0,2.1,UPI,Pending
+ORD1222,2025-08-10,39.0,West,Clothing,Phone,2,,10.0,2.8,Cash,Pending
+ORD1099,2025-04-09,48.0,East,Electronics,Phone,6,2146.33,5.0,1.5,Cash,Returned
+ORD1436,2026-03-12,23.0,West,Electronics,Online,4,1267.86,20.0,4.8,Cash,Delivered
+ORD1041,2025-02-10,25.0,,Clothing,Store,3,2362.91,15.0,2.1,Credit Card,Delivered
+ORD1249,2025-09-06,55.0,South,Furniture,Phone,2,1803.6,20.0,2.6,Cash,Returned
+ORD1042,2025-02-11,,,Groceries,Online,7,3327.89,10.0,4.2,UPI,Delivered
+ORD1265,2025-09-22,65.0,South,Electronics,Store,1,4483.97,10.0,,Cash,Delivered
+ORD1194,2025-07-13,35.0,West,Clothing,Store,2,410.31,5.0,1.2,UPI,Delivered
+ORD1206,2025-07-25,30.0,East,Groceries,Phone,6,543.84,10.0,3.4,Credit Card,Returned
+ORD1080,2025-03-21,50.0,North,Groceries,Store,1,886.88,0.0,1.1,Debit Card,Pending
+ORD1029,2025-01-29,44.0,West,Clothing,Online,4,4344.11,0.0,3.1,Debit Card,Delivered
+ORD1218,2025-08-06,22.0,South,Clothing,Store,7,1220.36,5.0,4.7,Debit Card,Returned
+ORD1348,2025-12-14,62.0,North,Clothing,Store,6,959.77,5.0,4.3,Credit Card,Returned
+ORD1245,2025-09-02,48.0,West,Groceries,Online,5,2198.03,5.0,2.5,Credit Card,Delivered
+ORD1282,2025-10-09,41.0,East,Clothing,Store,3,723.65,5.0,1.8,Debit Card,Delivered
+ORD1058,2025-02-27,25.0,West,Groceries,Phone,6,3377.84,5.0,2.9,Cash,Delivered
+ORD1398,2026-02-02,27.0,North,Clothing,Phone,3,4000.7,0.0,1.8,Credit Card,Returned
+ORD1063,2025-03-04,35.0,South,Electronics,Online,2,2936.99,10.0,3.0,Debit Card,Returned
+ORD1381,2026-01-16,18.0,North,Groceries,Store,2,2449.14,20.0,4.4,UPI,Delivered
+ORD1112,2025-04-22,55.0,South,Electronics,Online,5,1946.0,15.0,3.1,Debit Card,Delivered
+ORD1085,2025-03-26,48.0,South,Electronics,Store,1,4821.54,15.0,3.7,Debit Card,Pending
+ORD1243,2025-08-31,22.0,East,Groceries,Store,4,3276.1,,2.5,Cash,Returned
+ORD1201,2025-07-20,35.0,East,Groceries,Online,3,4022.86,0.0,1.5,Credit Card,Pending
+ORD1147,2025-05-27,19.0,South,Clothing,Store,2,2721.0,15.0,1.4,Credit Card,Returned
+ORD1189,2025-07-08,29.0,South,Clothing,Phone,4,4687.27,20.0,2.1,Cash,Returned
+ORD1130,2025-05-10,48.0,South,Clothing,Online,3,2202.23,20.0,1.1,Debit Card,Delivered
+ORD1306,2025-11-02,24.0,West,Clothing,Online,1,3839.46,20.0,2.3,Cash,Delivered
+ORD1097,2025-04-07,29.0,East,Groceries,Store,7,2182.4,5.0,1.2,DebitCard,Pending
+ORD1319,2025-11-15,63.0,East,Furniture,Online,6,2438.28,15.0,3.0,Cash,Pending
+ORD1418,2026-02-22,23.0,West,Furniture,Store,2,1215.54,,3.1,UPI,Delivered
+ORD1470,2026-04-15,62.0,North,Electronics,Online,2,4165.02,15.0,,Credit Card,Delivered
+ORD1142,2025-05-22,28.0,West,Furniture,Online,7,4203.63,20.0,2.7,UPI,Delivered
+ORD1455,2026-03-31,46.0,West,Clothing,Phone,6,2422.27,10.0,3.5,Credit Card,Returned
+ORD1427,2026-03-03,59.0,East,Clothing,Store,2,3669.04,10.0,1.3,Cash,Returned
+ORD1363,2025-12-29,28.0,North,Furniture,Phone,7,3882.06,5.0,2.9,Debit Card,Pending
+ORD1163,2025-06-12,37.0,North,Groceries,Online,3,4226.56,20.0,2.6,Credit Card,Returned
+ORD1217,2025-08-05,21.0,East,Clothing,Store,4,2230.32,5.0,,Cash,Delivered
+ORD1325,2025-11-21,64.0,East,Groceries,Phone,6,632.42,10.0,2.1,Cash,Pending
+ORD1239,2025-08-27,32.0,East,Furniture,Online,4,4494.1,15.0,2.5,Cash,Delivered
+ORD1407,2026-02-11,38.0,South,Furniture,Online,3,1200.98,15.0,3.2,Debit Card,Pending
+ORD1082,2025-03-23,38.0,West,Groceries,phne,1,2533.29,15.0,1.8,Debit Card,Returned
+ORD1488,2026-05-03,43.0,South,Electronics,Online,1,1158.03,0.0,4.2,Cash,Pending
+ORD1315,2025-11-11,29.0,West,,Phone,2,3978.11,5.0,2.4,Credit Card,Pending
+ORD1188,2025-07-07,36.0,East,,Store,2,2627.2,20.0,3.3,UPI,Delivered
+ORD1426,2026-03-02,27.0,West,Groceries,Online,4,4698.71,10.0,3.9,UPI,Delivered
+ORD1299,2025-10-26,31.0,South,Clothing,Store,2,1637.85,,1.0,UPI,Pending
+ORD1180,2025-06-29,42.0,West,Electronics,Store,4,2285.76,15.0,4.9,Credit Card,Delivered
+ORD1439,2026-03-15,21.0,South,Furniture,Phone,6,,15.0,2.7,Credit Card,Returned
+ORD1054,2025-02-23,40.0,South,Groceries,Store,7,1361.37,15.0,4.4,CREDIT CARD,Pending
+ORD1396,2026-01-31,59.0,East,Clothing,Phone,5,2372.76,20.0,5.0,UPI,Returned
+ORD1140,2025-05-20,38.0,West,Clothing,Online,3,321.06,15.0,4.4,Cash,Returned
+ORD1268,2025-09-25,34.0,South,Furniture,Store,6,4784.63,15.0,3.0,Debit Card,Delivered
+ORD1279,2025-10-06,21.0,South,Electronics,Online,3,822.39,20.0,4.4,Credit Card,Returned
+ORD1067,2025-03-08,61.0,North,Groceries,Phone,6,2857.07,10.0,3.0,Debit Card,Delivered
+ORD1425,2026-03-01,38.0,North,Furniture,Store,3,3926.11,15.0,4.6,Credit Card,Returned
+ORD1260,2025-09-17,46.0,East,Groceries,Store,7,3751.5,10.0,2.7,UPI,Delivered
+ORD1366,2026-01-01,,East,Electronics,Store,1,1144.07,15.0,3.7,UPI,Pending
+ORD1221,2025-08-09,24.0,North,Clothing,Online,7,4689.68,15.0,2.4,Credit Card,Returned
+ORD1100,2025-04-10,24.0,East,Furniture,Phone,2,680.16,15.0,2.0,Credit Card,Returned
+ORD1278,2025-10-05,55.0,North,Groceries,Online,1,2444.18,20.0,1.9,Cash,Delivered
+ORD1149,2025-05-29,57.0,West,Clothing,Phone,6,2880.5,20.0,4.1,Credit Card,Returned
+ORD1016,2025-01-16,125.0,North,Groceries,Phone,3,4050.34,20.0,3.1,Cash,Returned
+ORD1164,2025-06-13,37.0,North,Clothing,Store,7,4722.57,20.0,2.7,Cash,Pending
+ORD1284,2025-10-11,41.0,North,Groceries,Phone,6,3554.64,15.0,3.8,Cash,Returned
+ORD1047,2025-02-16,39.0,South,Electronics,Phone,4,563.73,10.0,2.8,Cash,Delivered
+ORD1087,2025-03-28,22.0,East,Groceries,Phone,6,1019.29,10.0,2.4,Cash,Delivered
+ORD1038,2025-02-07,57.0,North,Electronics,STORE,1,1713.39,0.0,1.1,Debit Card,Returned
+ORD1415,2026-02-19,18.0,East,Clothing,Online,3,4595.24,15.0,2.9,Credit Card,Pending
+ORD1385,2026-01-20,19.0,West,Furniture,Store,2,4916.64,0.0,1.2,UPI,Delivered
+ORD1331,2025-11-27,44.0,North,Furniture,Store,1,4460.51,20.0,3.3,Debit Card,Delivered
+ORD1173,2025-06-22,55.0,East,Furniture,Online,7,2336.38,10.0,3.0,Cash,Returned
+ORD1074,2025-03-15,24.0,North,Clothing,Phone,3,3954.58,5.0,4.4,Cash,Returned
+ORD1275,2025-10-02,38.0,West,Groceries,Phone,2,3569.97,10.0,4.5,Debit Card,Pending
+ORD1105,2025-04-15,56.0,West,Furniture,Online,7,,20.0,3.4,UPI,Pending
+ORD1213,2025-08-01,55.0,East,Furniture,Phone,5,995.76,20.0,4.5,Credit Card,Pending
+ORD1254,2025-09-11,33.0,West,Groceries,Store,4,2182.9,5.0,3.4,Debit Card,Delivered
+ORD1017,2025-01-17,42.0,West,Furniture,Store,3,934.67,0.0,2.1,UPI,Pending
+ORD1311,2025-11-07,,North,Clothing,Online,2,4994.27,5.0,5.0,Cash,Returned
+ORD1092,2025-04-02,56.0,West,Furniture,Store,3,4073.72,5.0,4.4,Credit Card,Pending
+ORD1089,2025-03-30,3.0,West,Clothing,Phone,3,4402.92,15.0,3.9,,Returned
+ORD1428,2026-03-04,56.0,South,Groceries,Online,3,2261.99,0.0,3.8,UPI,Pending
+ORD1141,2025-05-21,65.0,East,Groceries,Phone,5,4685.78,15.0,4.6,Credit Card,Returned
+ORD1195,2025-07-14,64.0,,Clothing,Online,5,1056.11,5.0,3.4,,Pending
+ORD1103,2025-04-13,56.0,East,Groceries,Phone,2,1493.55,0.0,4.2,UPI,Delivered
+ORD1259,2025-09-16,26.0,North,Clothing,Store,1,1155.93,0.0,,Debit Card,Pending
+ORD1175,2025-06-24,51.0,East,Electronics,Phone,2,1871.84,15.0,2.4,UPI,Pending
+ORD1171,2025-06-20,23.0,West,Clothing,Phone,1,3553.71,0.0,2.7,Debit Card,Pending
+ORD1247,2025-09-04,54.0,East,Groceries,Phone,5,4295.52,10.0,2.0,Debit Card,Pending
+ORD1158,2025-06-07,44.0,East,Groceries,Phone,5,562.0,20.0,2.1,UPI,Returned
+ORD1071,2025-03-12,56.0,West,Clothing,Online,2,2532.45,15.0,4.4,Cash,Returned
+ORD1134,2025-05-14,44.0,South,Groceries,Phone,3,4968.36,15.0,4.7,UPI,Delivered
+ORD1281,2025-10-08,31.0,West,Clothing,Online,6,,0.0,2.7,Debit Card,Delivered
+ORD1499,2026-05-14,62.0,West,Furniture,Online,1,2433.06,15.0,4.3,Cash,Returned
+ORD1372,2026-01-07,49.0,North,Furniture,Online,6,2642.68,0.0,2.3,Debit Card,Pending
+ORD1223,2025-08-11,51.0,West,Groceries,Store,1,625.83,15.0,2.7,Cash,Returned
+ORD1343,2025-12-09,47.0,West,Electronics,Phone,4,4751.54,10.0,3.9,Debit Card,Pending
+ORD1351,2025-12-17,43.0,West,Electronics,Online,4,4575.1,15.0,-2.0,UPI,Delivered
+ORD1353,2025-12-19,32.0,West,Furniture,Store,6,3420.77,0.0,1.9,UPI,Delivered
+ORD1493,2026-05-08,54.0,North,Electronics,Online,7,233.19,0.0,1.2,UPI,Returned
+ORD1233,2025-08-21,18.0,West,Groceries,Phone,7,3005.49,10.0,1.4,Credit Card,Returned
+ORD1019,2025-01-19,58.0,South,Electronics,Store,6,2543.33,15.0,3.5,Cash,Pending
+ORD1178,2025-06-27,25.0,North,Electronics,Store,4,120000.0,15.0,4.3,Credit Card,Pending
+ORD1387,2026-01-22,21.0,North,Clothing,Store,7,2076.44,0.0,4.9,UPI,Returned
+ORD1021,2025-01-21,42.0,South,Electronics,Phone,3,4857.34,20.0,3.6,Cash,Pending
+ORD1056,2025-02-25,,East,Groceries,Online,3,4644.77,10.0,2.9,Cash,Pending
+ORD1285,2025-10-12,39.0,South,Furniture,Phone,5,442.66,20.0,1.8,Cash,Pending
+ORD1424,2026-02-28,45.0,North,Clothing,Store,6,728.64,10.0,1.4,UPI,Returned
+ORD1361,2025-12-27,58.0,West,Electronics,Phone,5,1339.87,10.0,4.3,Debit Card,Pending
+ORD1035,2025-02-04,,East,Electronics,Phone,7,4641.17,0.0,1.4,UPI,Delivered
+ORD1182,2025-07-01,25.0,North,Groceries,Online,2,3099.88,0.0,4.9,Cash,Returned
+ORD1185,2025-07-04,41.0,North,Furniture,Store,5,1108.52,20.0,3.1,Cash,Pending
+ORD1151,2025-05-31,59.0,South,Furniture,Online,3,2280.58,0.0,3.6,UPI,Returned
+ORD1208,2025-07-27,64.0,East,Clothing,Phone,6,2245.42,15.0,2.8,Cash,Delivered
+ORD1240,2025-08-28,48.0,West,Electronics,Online,7,2430.25,20.0,3.1,Cash,Delivered
+ORD1293,2025-10-20,,East,Furniture,Store,2,1867.97,5.0,3.4,Credit Card,Pending
+ORD1370,2026-01-05,55.0,North,Clothing,Phone,2,289.36,15.0,3.1,Credit Card,Returned
+ORD1296,2025-10-23,42.0,,Clothing,Online,6,2021.09,,1.2,Cash,Delivered
+ORD1098,2025-04-08,50.0,West,Groceries,Phone,7,1912.92,,3.0,Credit Card,
+ORD1236,2025-08-24,52.0,East,Furniture,Phone,6,349.08,5.0,4.5,Cash,Pending
+ORD1397,2026-02-01,20.0,East,Clothing,Store,7,1518.21,10.0,2.0,Cash,Delivered
+ORD1453,2026-03-29,41.0,East,Electronics,Online,1,1825.05,15.0,3.6,Cash,Delivered
+ORD1155,2025-06-04,38.0,East,Furniture,Online,5,1027.88,15.0,3.4,Cash,Delivered
+ORD1123,2025-05-03,49.0,North,Furniture,Phone,5,2084.47,5.0,2.1,Debit Card,Delivered
+ORD1114,2025-04-24,40.0,South,Furniture,Phone,7,296.47,0.0,3.5,UPI,Delivered
+ORD1442,2026-03-18,32.0,South,Clothing,Online,1,4574.45,5.0,1.6,Debit Card,Pending
+ORD1342,2025-12-08,31.0,East,Electronics,Online,3,383.93,10.0,1.3,Debit Card,Returned
+ORD1172,2025-06-21,22.0,East,Clothing,Store,6,2466.4,0.0,2.0,Credit Card,Pending
+ORD1109,2025-04-19,40.0,West,Groceries,Online,2,3481.62,15.0,2.4,Credit Card,Pending
+ORD1079,2025-03-20,45.0,West,Furniture,Online,2,1424.67,20.0,2.2,Cash,Pending
+ORD1095,2025-04-05,61.0,South,Furniture,Phone,2,4912.51,5.0,4.6,Credit Card,Returned
+ORD1062,2025-03-03,53.0,North,Clothing,Online,4,4627.11,0.0,2.1,Debit Card,Delivered
+ORD1337,2025-12-03,64.0,West,Clothing,Phone,4,1788.74,0.0,4.5,Debit Card,Returned
+ORD1466,2026-04-11,64.0,East,Electronics,Phone,2,3873.95,20.0,3.9,Debit Card,Delivered
+ORD1126,2025-05-06,45.0,North,Groceries,Phone,2,495.6,15.0,2.5,Debit Card,Returned
+ORD1479,2026-04-24,49.0,South,Electronics,Online,1,251.37,10.0,2.5,UPI,
+ORD1395,2026-01-30,52.0,East,Electronics,Online,4,1008.34,15.0,3.4,Debit Card,Pending
+ORD1486,2026-05-01,29.0,East,Groceries,Phone,3,3755.73,5.0,2.5,UPI,Delivered
+ORD1422,2026-02-26,51.0,East,Groceries,Store,6,3132.69,15.0,1.8,Cash,Returned
+ORD1274,2025-10-01,64.0,East,Clothing,Store,4,3826.68,0.0,4.4,Credit Card,Delivered
+ORD1410,2026-02-14,18.0,North,Furniture,Phone,1,272.07,20.0,4.7,Debit Card,Pending
+ORD1025,2025-01-25,55.0,South,Groceries,Store,1,727.46,5.0,2.8,Cash,Pending
+ORD1322,2025-11-18,23.0,East,Furniture,Phone,1,2884.02,0.0,1.3,Cash,Returned
+ORD1431,2026-03-07,22.0,East,Furniture,Online,1,3749.38,15.0,4.3,Cash,Returned
+ORD1011,2025-01-11,43.0,West,Furniture,Store,4,316.46,20.0,1.2,Cash,Pending
+ORD1127,2025-05-07,21.0,South,,Store,3,3293.18,15.0,2.4,UPI,Pending
+ORD1500,2026-05-15,38.0,East,Groceries,Online,7,2302.71,10.0,3.0,UPI,Delivered
+ORD1492,2026-05-07,59.0,East,Furniture,Store,2,1230.66,15.0,2.6,Cash,Pending
+ORD1179,2025-06-28,61.0,East,Furniture,Phone,5,3921.36,10.0,2.0,UPI,Pending
+ORD1435,2026-03-11,38.0,South,Furniture,Online,4,677.44,0.0,3.8,Debit Card,Returned
+ORD1378,2026-01-13,53.0,East,Groceries,Phone,1,,5.0,3.4,Credit Card,Delivered
+ORD1224,2025-08-12,27.0,North,Clothing,Phone,3,2538.47,20.0,1.8,Cash,Pending
+ORD1352,2025-12-18,20.0,West,Furniture,Online,6,786.27,0.0,,Debit Card,Pending
+ORD1094,2025-04-04,36.0,West,Furniture,Online,2,2865.52,10.0,1.9,Cash,Pending
+ORD1070,2025-03-11,40.0,East,Electronics,Phone,3,4275.51,5.0,3.0,Cash,Delivered
+ORD1037,2025-02-06,59.0,South,Groceries,Online,5,2018.31,0.0,4.8,Cash,Delivered
+ORD1161,2025-06-10,65.0,,Clothing,Store,6,4167.09,10.0,2.8,Credit Card,Delivered
+ORD1012,2025-01-12,64.0,East,Groceries,Online,3,2066.2,10.0,2.1,UPI,Returned
+ORD1145,2025-05-25,65.0,West,Furniture,Online,3,4190.07,20.0,2.2,Debit Card,Delivred
+ORD1354,2025-12-20,38.0,North,Groceries,Online,4,4090.92,5.0,3.2,Credit Card,
+ORD1128,2025-05-08,54.0,South,Clothing,Store,5,4369.9,5.0,2.3,Debit Card,Delivered
+ORD1382,2026-01-17,62.0,West,Furniture,Online,4,4322.89,5.0,2.0,Cash,Returned
+ORD1010,2025-01-10,22.0,North,Clothing,Phone,5,4983.72,5.0,3.8,Credit Card,Returned
+ORD1464,2026-04-09,38.0,North,Electronics,Phone,5,4429.3,5.0,3.4,Credit Card,
+ORD1177,2025-06-26,52.0,East,Furniture,Online,1,539.79,5.0,2.7,UPI,Pending
+ORD1232,2025-08-20,59.0,South,,Phone,1,427.45,20.0,3.6,Credit Card,Delivered
+ORD1211,2025-07-30,150.0,East,Clothing,Store,5,3876.79,5.0,5.0,UPI,Delivered
+ORD1129,2025-05-09,45.0,East,Clothing,Store,1,3207.75,20.0,1.4,Debit Card,Pending
+ORD1144,2025-05-24,37.0,South,Groceries,Store,5,393.14,10.0,4.2,Debit Card,Returned
+ORD1242,2025-08-30,46.0,West,Groceries,Phone,5,4128.85,5.0,1.2,Cash,Pending
+ORD1008,2025-01-08,51.0,North,Clothing,Store,2,4117.06,20.0,,Cash,Delivered
+ORD1255,2025-09-12,49.0,East,Clothing,Store,3,4079.4,0.0,4.9,Credit Card,Delivered
+ORD1371,2026-01-06,34.0,South,Groceries,Online,1,1119.19,0.0,2.8,Cash,Returned
+ORD1335,2025-12-01,40.0,West,Clothing,Store,4,3070.87,0.0,2.7,Debit Card,Delivered
+ORD1009,2025-01-09,27.0,South, electronics ,Phone,6,2677.7,0.0,1.6,Debit Card,Pending
+ORD1157,2025-06-06,24.0,West,Electronics,Phone,4,4825.43,10.0,1.4,Cash,Returned
+ORD1028,2025-01-28,57.0,North,Furniture,Online,7,606.09,0.0,2.5,UPI,Delivered
+ORD1267,2025-09-24,39.0,East,Electronics,Store,5,642.55,15.0,4.0,Debit Card,Delivered
+ORD1065,2025-03-06,37.0,West,Groceries,Store,5,288.86,15.0,2.7,,Delivered
+ORD1256,2025-09-13,24.0,South,Electronics,Online,5,2578.24,5.0,3.1,Credit Card,Pending
+ORD1468,2026-04-13,46.0,South,Furniture,Store,5,3071.18,5.0,3.4,Credit Card,Pending
+ORD1154,2025-06-03,32.0,West,Groceries,Store,4,1622.21,10.0,,Debit Card,Pending
+ORD1049,2025-02-18,50.0,East,Clothing,Store,6,3643.26,5.0,1.6,Credit Card,Delivered
+ORD1209,2025-07-28,30.0,South,Furniture,Online,2,4733.9,10.0,1.6,Credit Card,Pending
+ORD1288,2025-10-15,45.0,East,Electronics,Online,6,3765.15,0.0,4.1,Cash,Pending
+ORD1002,2025-01-02,55.0,East,Clothing,Online,1,626.27,15.0,2.8,UPI,Delivered
+ORD1270,2025-09-27,46.0,South,Electronics,Online,7,1068.57,5.0,4.5,Debit Card,Pending
+ORD1266,2025-09-23,,West,Electronics,Phone,1,1435.67,10.0,1.5,Cash,Pending
+ORD1327,2025-11-23,29.0,East,Clothing,Online,3,3985.72,5.0,,Debit Card,Delivered
+ORD1334,2025-11-30,57.0,North,Groceries,Online,6,1413.62,15.0,1.6,Cash,Delivered
+ORD1096,2025-04-06,31.0,West,Electronics,Online,6,3075.34,5.0,2.4,UPI,Pending
+ORD1463,2026-04-08,53.0,West,Electronics,Online,4,4901.89,15.0,1.4,Debit Card,Returned
+ORD1491,2026-05-06,62.0,South,Furniture,Store,3,1303.93,15.0,4.8,Credit Card,Delivered
+ORD1317,2025-11-13,53.0,North,Clothing,Online,1,497.65,10.0,1.7,Debit Card,Pending
+ORD1117,2025-04-27,19.0,North,Groceries,Phone,7,1150.2,0.0,2.1,Credit Card,Returned
+ORD1046,2025-02-15,64.0,North,Electronics,Store,7,1955.1,15.0,1.2,Credit Card,Returned
+ORD1162,2025-06-11,49.0,East,Furniture,Store,2,4881.9,10.0,2.1,UPI,Delivered
+ORD1386,2026-01-21,23.0,East,Electronics,Online,7,2118.03,10.0,4.0,Cash,Returned
+ORD1118,2025-04-28,24.0,South,Clothing,Store,4,784.16,10.0,1.2,Credit Card,Delivered
+ORD1289,2025-10-16,,East,Electronics,Store,7,4093.86,20.0,1.8,Credit Card,Pending
+ORD1078,2025-03-19,28.0,East,Electronics,Phone,4,2868.88,20.0,1.7,UPI,Returned
+ORD1489,2026-05-04,54.0,North,Electronics,Online,4,2703.33,10.0,1.4,Cash,Returned
+ORD1064,2025-03-05,64.0,North,Clothng,Phone,6,122.63,15.0,1.4,Debit Card,Delivered
+ORD1402,2026-02-06,,North,Electronics,Store,4,1443.26,20.0,4.2,Debit Card,Delivered
+ORD1390,2026-01-25,25.0,South,Groceries,Store,7,3676.09,20.0,1.3,Cash,Delivered
+ORD1231,2025-08-19,40.0,East,Groceries,Phone,5,2166.65,15.0,2.4,UPI,Returned
+ORD1298,2025-10-25,39.0,South,Clothing,Online,4,3783.73,0.0,1.2,Debit Card,Pending
+ORD1187,2025-07-06,25.0,South,Electronics,Store,3,1171.65,0.0,4.3,Cash,Returned
+ORD1339,2025-12-05,27.0,North,Groceries,Online,1,1551.87,20.0,3.3,Credit Card,Delivered
+ORD1200,2025-07-19,64.0,North,Clothing,Phone,2,1089.15,15.0,3.7,Cash,Pending
+ORD1457,2026-04-02,25.0,South,Groceries,Store,6,559.66,10.0,3.4,UPI,Delivered
+ORD1122,2025-05-02,50.0,South,Electronics,Online,7,4741.87,5.0,1.1,,Delivered
+ORD1469,2026-04-14,26.0,West,Groceries,Phone,1,3326.56,10.0,3.4,Debit Card,Delivered
+ORD1434,2026-03-10,24.0,East,Clothing,Phone,3,1510.49,15.0,2.3,Debit Card,Delivered
+ORD1308,2025-11-04,44.0,North,Electronics,Store,2,2539.87,0.0,2.7,Debit Card,Returned
+ORD1462,2026-04-07,24.0,South,Furniture,Phone,2,1975.64,20.0,3.7,UPI,Pending
+ORD1159,2025-06-08,42.0,North,Furniture,Phone,6,4349.78,5.0,2.7,UPI,Pending
+ORD1086,2025-03-27,51.0,West,Groceries,Online,5,4292.65,5.0,2.1,Credit Card,Returned
+ORD1226,2025-08-14,32.0,North,Groceries,Phone,5,2590.15,20.0,2.0,Credit Card,Delivered
+ORD1263,2025-09-20,32.0,West,Furniture,Online,1,3171.44,10.0,2.8,Debit Card,Delivered
+ORD1332,2025-11-28,35.0,North,Clothing,Phone,7,,5.0,2.5,Cash,Delivered
+ORD1413,2026-02-17,31.0,South,Furniture,Online,7,3936.24,0.0,2.7,Debit Card,Returned
+ORD1077,2025-03-18,33.0,West,Clothing,Store,4,1928.0,15.0,4.9,Credit Card,Pending
+ORD1391,2026-01-26,53.0,North,,Online,4,3797.41,10.0,3.4,UPI,Returned
+ORD1376,2026-01-11,22.0,East,Groceries,Online,7,3760.67,15.0,1.6,Debit Card,Delivered
+ORD1088,2025-03-29,32.0,North,Groceries,Online,5,,15.0,,UPI,Returned
+ORD1101,2025-04-11,57.0,East,Furniture,Online,7,3994.28,10.0,4.0,Debit Card,Pending
+ORD1183,2025-07-02,41.0,West,Clothing,Online,5,272.36,5.0,4.4,Debit Card,Pending
+ORD1106,2025-04-16,55.0,East,Electronics,Phone,2,217.45,0.0,8.5,Debit Card,Delivered
+ORD1450,2026-03-26,31.0,South,Electronics,Online,2,3637.0,0.0,3.3,UPI,Pending
+ORD1050,2025-02-19,55.0,East,Electronics,Online,5,2006.57,15.0,2.3,Cash,Returned
+ORD1383,2026-01-18,,South,Furniture,Online,7,3247.04,10.0,1.6,Credit Card,Returned
+ORD1006,2025-01-06,59.0, south ,Groceries,Online,1,4276.67,20.0,,Cash,Returned
+ORD1018,2025-01-18,24.0,North,Furniture,Online,6,4895.31,20.0,1.1, upi ,Returned
+ORD1235,2025-08-23,41.0,North,Clothing,Phone,5,3224.28,5.0,4.0,Credit Card,Pending
+ORD1405,2026-02-09,41.0,South,Electronics,Online,3,4724.61,20.0,4.2,UPI,Delivered
+ORD1496,2026-05-11,37.0,East,Furniture,Online,2,3214.25,5.0,3.1,UPI,Delivered
+ORD1107,2025-04-17,55.0,South,Electronics,Online,6,2650.24,,3.9,Cash,Pending
+ORD1135,2025-05-15,56.0,North,Clothing,Store,4,4797.67,,3.0,Debit Card,Returned
+ORD1406,2026-02-10,42.0,East,Electronics,Online,6,2070.03,15.0,2.0,Credit Card,Delivered
+ORD1227,2025-08-15,56.0,East,Electronics,Phone,7,2239.67,,3.8,Credit Card,Pending
+ORD1215,2025-08-03,53.0,,Electronics,Store,1,3300.64,15.0,4.7,Cash,Returned
+ORD1191,2025-07-10,50.0,West,,Phone,3,1258.17,10.0,1.5,Debit Card,Pending
+ORD1444,2026-03-20,41.0,South,Furniture,Online,2,3708.96,20.0,3.2,Cash,Pending
+ORD1321,2025-11-17,33.0,North,Electronics,Online,1,2096.08,0.0,1.1,Credit Card,Pending
+ORD1283,2025-10-10,50.0,North,Furniture,Online,3,2796.17,0.0,2.4,Cash,Returned
+ORD1030,2025-01-30,39.0,West,FURNITURE,Phone,3,2987.72,0.0,3.4,UPI,Delivered
+ORD1170,2025-06-19,19.0,North,Groceries,Phone,7,4861.84,5.0,3.0,UPI,Returned
+ORD1181,2025-06-30,63.0,East,Clothing,Phone,5,4660.35,15.0,4.1,Cash,Delivered
+ORD1101,2025-04-11,57.0,East,Furniture,Online,7,3994.28,10.0,4.0,Debit Card,Pending
+ORD1198,2025-07-17,23.0,East,Groceries,Online,7,2732.37,10.0,3.0,Cash,Returned
+ORD1210,2025-07-29,55.0,South,Groceries,Online,1,1953.72,20.0,1.4,UPI,Returned
+ORD1136,2025-05-16,32.0,East,Electronics,Store,5,297.96,10.0,3.1,UPI,Pending
+ORD1474,2026-04-19,40.0,South,Electronics,Store,2,2861.26,5.0,3.1,UPI,Delivered
+ORD1432,2026-03-08,53.0,East,Electronics,Store,4,4120.48,0.0,3.9,,Pending
+ORD1199,2025-07-18,34.0,North,Groceries,Store,4,3167.35,5.0,2.0,Debit Card,Returned
+ORD1374,2026-01-09,35.0,North,Furniture,Phone,3,536.31,10.0,2.0,UPI,Delivered
+ORD1167,2025-06-16,33.0,East,Electronics,Phone,3,2773.81,10.0,4.6,Debit Card,Delivered
+ORD1388,2026-01-23,57.0,North,Furniture,Store,7,4624.4,0.0,1.2,Cash,Delivered
+ORD1137,2025-05-17,46.0,North,Clothing,Online,4,3558.41,10.0,2.3,Credit Card,Delivered
+ORD1286,2025-10-13,63.0,,Electronics,Online,6,2457.5,10.0,1.4,Debit Card,Pending
+ORD1336,2025-12-02,56.0,West,Groceries,Online,4,4700.15,15.0,3.8,UPI,Returned
+ORD1132,2025-05-12,44.0,South,Clothing,Phone,7,275.9,10.0,4.0,Credit Card,Pending
+ORD1040,2025-02-09,,North,Groceries,Store,4,2882.88,20.0,4.1,UPI,Returned
+ORD1216,2025-08-04,31.0,West,Electronics,Phone,3,3396.98,5.0,1.4,UPI,Pending
+ORD1044,2025-02-13,35.0,North,Furniture,Store,6,1671.51,15.0,,Debit Card,Returned
+ORD1055,2025-02-24,41.0,West,Electronics,Store,6,4151.27,10.0,2.3,UPI,Pending
+ORD1478,2026-04-23,18.0,East,Furniture,Store,2,4338.99,20.0,1.8,Debit Card,Delivered
+ORD1300,2025-10-27,,South,Electronics,Store,7,1436.74,,3.9,Cash,Pending
+ORD1459,2026-04-04,58.0,West,Furniture,Store,4,4390.14,0.0,2.1,Debit Card,Pending
+ORD1305,2025-11-01,44.0,East,Clothing,Online,7,1256.39,0.0,,UPI,Delivered
+ORD1036,2025-02-05,21.0,North,Clothing,Online,6,4670.62,0.0,4.1,UPI,Returned
+ORD1316,2025-11-12,49.0,West,Furniture,Online,1,2358.56,0.0,2.1,Debit Card,Delivered
+ORD1310,2025-11-06,23.0,West,Groceries,Phone,4,,15.0,4.6,Credit Card,Pending
+ORD1277,2025-10-04,40.0,South,Clothing,Online,2,1852.64,10.0,3.2,UPI,Pending
+ORD1125,2025-05-05,59.0,East,Groceries,Store,6,4874.64,20.0,2.5,UPI,Delivered
+ORD1143,2025-05-23,31.0,West,Groceries,Store,7,675.77,20.0,4.1,Debit Card,Returned
+ORD1111,2025-04-21,31.0,West,Clothing,Phone,2,3374.82,10.0,3.1,Debit Card,Delivered
+ORD1324,2025-11-20,61.0,East,Groceries,Phone,5,4199.4,0.0,1.3,Credit Card,Delivered
+ORD1333,2025-11-29,32.0,South,Furniture,Store,2,2068.14,20.0,4.3,Credit Card,Returned
+ORD1394,2026-01-29,46.0,West,Clothing,Phone,2,1082.76,5.0,1.0,Cash,Delivered
+ORD1440,2026-03-16,37.0,East,Groceries,Online,1,2036.0,10.0,4.0,Debit Card,Delivered
+ORD1108,2025-04-18,49.0,East,Groceries,Store,1,2372.01,15.0,5.0,Cash,Pending
+ORD1447,2026-03-23,33.0,West,Groceries,Online,6,1023.8,0.0,1.2,Debit Card,Delivered
+ORD1013,2025-01-13,53.0,West,Electronics, online ,2,1687.29,0.0,1.6,Debit Card,Returned
+ORD1273,2025-09-30,25.0,North,Groceries,Store,3,4425.85,10.0,4.0,UPI,Pending
+ORD1048,2025-02-17,60.0,East,Clothing,Phone,4,913.71,20.0,,Debit Card,Delivered
+ORD1204,2025-07-23,51.0,North,Groceries,Online,3,4749.33,20.0,1.7,Debit Card,Pending
+ORD1446,2026-03-22,49.0,North,Electronics,Online,7,2663.14,15.0,3.3,Credit Card,Delivered
+ORD1120,2025-04-30,,North,Furniture,Phone,5,1786.29,0.0,2.0,UPI,Delivered
+ORD1022,2025-01-22,35.0,North,Electronics,Phone,5,1965.59,5.0,1.4,Credit Card,Pending
+ORD1403,2026-02-07,33.0,North,Furniture,Phone,6,1348.17,10.0,4.0,Debit Card,Delivered
+ORD1084,2025-03-25,57.0,North,Clothing,Store,5,4830.54,5.0,1.7,,
+ORD1131,2025-05-11,45.0,East,Furniture,Store,6,2212.27,10.0,1.8,cash,Pending
+ORD1484,2026-04-29,56.0,East,Electronics,Phone,3,1362.3,15.0,2.4,Cash,Returned
+ORD1330,2025-11-26,44.0,North,Furniture,Phone,2,4377.27,0.0,3.0,Credit Card,Pending
+ORD1230,2025-08-18,26.0,East,Furniture,Online,7,2441.94,15.0,3.6,Credit Card,Pending
+ORD1497,2026-05-12,23.0,East,,Store,6,3745.57,0.0,3.2,Cash,Returned
+ORD1287,2025-10-14,25.0,North,Groceries,Online,7,3932.83,0.0,4.6,Credit Card,Pending
+ORD1124,2025-05-04,40.0,South,Electronics,Online,5,4063.95,10.0,1.8,Debit Card,Returned
+ORD1034,2025-02-03,44.0,South,Furniture,Online,5,3202.43,20.0,,UPI,Pending
+ORD1476,2026-04-21,55.0,North,Furniture,Online,3,370.53,15.0,1.2,Debit Card,Pending
+ORD1005,2025-01-05,38.0,South,Electronics,Store,6,697.65,0.0,1.5,Cash,Pending
+ORD1412,2026-02-16,29.0,North,Clothing,Phone,1,3232.33,20.0,4.9,Credit Card,Pending
+ORD1020,2025-01-20,39.0,NORTH,Electronics,Store,4,2518.99,20.0,2.5,Debit Card,Pending
+ORD1220,2025-08-08,61.0,East,Furniture,Store,2,,5.0,2.3,Credit Card,Pending
+ORD1380,2026-01-15,30.0,East,Clothing,Online,5,2109.24,0.0,3.8,Debit Card,Delivered
+ORD1026,2025-01-26,48.0,South,Electronics,Online,4,1673.32,5.0,2.6,UPI,Delivered
+ORD1420,2026-02-24,42.0,East,Furniture,Store,3,4350.38,15.0,4.7,Debit Card,Returned
+ORD1357,2025-12-23,25.0,North,Furniture,Store,3,4826.14,5.0,3.0,Debit Card,Pending
+ORD1150,2025-05-30,20.0,West,Groceries,Phone,6,2046.44,15.0,1.4,Debit Card,Returned
+ORD1225,2025-08-13,52.0,West,Furniture,Store,3,2645.79,0.0,4.6,Debit Card,Delivered
+ORD1248,2025-09-05,37.0,South,Furniture,Store,2,3192.22,20.0,3.5,Cash,Delivered
+ORD1475,2026-04-20,48.0,North,Groceries,Store,1,2528.46,0.0,2.5,UPI,Returned
+ORD1152,2025-06-01,31.0,East,Clothing,Online,3,409.27,0.0,1.1,Debit Card,Returned
+ORD1483,2026-04-28,30.0,East,Furniture,Online,2,3773.56,15.0,1.4,Credit Card,Returned
+ORD1318,2025-11-14,52.0,North,Clothing,Online,4,177.45,20.0,4.1,UPI,Returned
+ORD1292,2025-10-19,30.0,South,Groceries,Phone,3,1279.69,0.0,3.8,Cash,Delivered
+ORD1234,2025-08-22,54.0,West,Clothing,Phone,1,1217.04,20.0,4.8,UPI,Pending
+ORD1011,2025-01-11,43.0,West,Furniture,Store,4,316.46,20.0,1.2,Cash,Pending
+ORD1280,2025-10-07,21.0,West,Groceries,Phone,5,1439.81,10.0,3.6,UPI,Delivered
+ORD1072,2025-03-13,27.0,Wset,Electronics,Store,5,2382.21,20.0,2.8,Debit Card,Returned
+ORD1253,2025-09-10,27.0,North,Electronics,Store,2,1917.47,20.0,2.5,Debit Card,Delivered
+ORD1093,2025-04-03,58.0,North,Groceries,Store,6,2460.64,20.0,3.3,UPI,Pending
+ORD1482,2026-04-27,57.0,East,Electronics,Store,7,349.32,0.0,1.9,,Returned
+ORD1350,2025-12-16,25.0,East,Clothing,Online,4,1397.09,5.0,1.1,Debit Card,Delivered
+ORD1416,2026-02-20,50.0,South,Groceries,Store,4,4269.89,0.0,1.4,UPI,Delivered
+ORD1375,2026-01-10,60.0,East,Groceries,Store,5,2036.65,15.0,2.5,Debit Card,Returned
+ORD1401,2026-02-05,65.0,North,Groceries,Store,1,1403.55,10.0,3.4,Cash,Returned
+ORD1193,2025-07-12,47.0,West,Electronics,Store,3,,0.0,3.9,,Returned
+ORD1258,2025-09-15,22.0,South,Clothing,Store,5,2352.58,10.0,4.2,Credit Card,Pending
+ORD1485,2026-04-30,40.0,East,Furniture,Store,3,4346.38,20.0,4.3,Debit Card,Delivered
+ORD1340,2025-12-06,63.0,West,Furniture,Store,1,932.02,20.0,1.3,Credit Card,Returned
+ORD1494,2026-05-09,46.0,South,Furniture,Store,5,4796.72,5.0,4.7,UPI,Pending
+ORD1196,2025-07-15,,South,Clothing,Phone,6,2885.99,15.0,4.3,Credit Card,Delivered
+ORD1344,2025-12-10,42.0,North,Clothing,Phone,6,2074.11,5.0,2.2,Credit Card,Delivered
+ORD1138,2025-05-18,,South,Furniture,Store,1,1578.65,10.0,4.1,Debit Card,Pending
+ORD1261,2025-09-18,56.0,North,Furniture,Store,1,742.66,0.0,3.8,Cash,Delivered
+ORD1039,2025-02-08,31.0,East,Furniture,Phone,7,2310.13,10.0,3.4,Cash,Returned
+ORD1202,2025-07-21,61.0,East,Furniture,Online,1,3127.17,5.0,4.7,Credit Card,Pending
+ORD1471,2026-04-16,53.0,South,Groceries,Phone,7,219.81,10.0,2.8,Debit Card,Returned
+ORD1291,2025-10-18,56.0,North,Electronics,Store,200,4120.73,0.0,4.9,Cash,Returned
+ORD1449,2026-03-25,43.0,West,Clothing,Online,6,4807.07,20.0,,Credit Card,Returned
+ORD1190,2025-07-09,32.0,West,Electronics,Online,5,4888.24,0.0,4.7,Credit Card,Delivered
+ORD1252,2025-09-09,41.0,North,Furniture,Phone,4,4806.88,15.0,4.1,Credit Card,Delivered
+ORD1113,2025-04-23,44.0,West,Electronics,Phone,7,3131.7,15.0,1.7,Cash,Pending
+ORD1438,2026-03-14,62.0,North,Clothing,Store,5,2575.86,10.0,3.7,UPI,Pending
+ORD1184,2025-07-03,51.0,West,Furniture,Phone,5,871.86,10.0,1.6,Cash,Pending
+ORD1153,2025-06-02,62.0,North,Furniture,Online,6,4846.89,10.0,4.1,Credit Card,Delivered
+ORD1313,2025-11-09,23.0,East,Groceries,Phone,4,4459.92,15.0,2.5,UPI,Delivered
+ORD1326,2025-11-22,,North,Electronics,Phone,6,1203.37,20.0,4.9,Credit Card,Pending
+ORD1192,2025-07-11,48.0,West,Furniture,Phone,3,340.68,15.0,3.3,Cash,Pending
+ORD1045,2025-02-14,21.0,eAst,Clothing,Online,2,1794.08,0.0,4.9,Cash,Delivered
+ORD1445,2026-03-21,42.0,North,Electronics,Store,5,3422.06,0.0,2.9,Credit Card,Delivered
+ORD1276,2025-10-03,41.0,West,Clothing,Online,3,958.38,0.0,1.1,UPI,Returned
+ORD1007,2025-01-07,22.0,East,Groceries,Phone,4,3795.93,20.0,3.0,Credit Card,Delivered
+ORD1251,2025-09-08,26.0,West,Electronics,Phone,4,3392.09,,3.1,UPI,Returned
+ORD1312,2025-11-08,50.0,West,Furniture,Store,1,3106.23,10.0,1.3,Cash,Pending
+ORD1076,2025-03-17,40.0,South,Electronics,Online,3,4405.94,15.0,3.1,Credit Card,Pending
+ORD1001,2025-01-01,22.0,North,Groceries,Store,7,589.17,0.0,4.4,UPI,Returned
+ORD1429,2026-03-05,19.0,South,Furniture,Online,6,4395.72,15.0,,UPI,Delivered
+ORD1392,2026-01-27,26.0,East,Clothing,Online,2,579.16,20.0,4.0,,Pending
+ORD1384,2026-01-19,29.0,North,Groceries,Phone,3,3482.97,10.0,1.0,Credit Card,Delivered
+ORD1433,2026-03-09,57.0,South,Electronics,Phone,2,3771.83,15.0,3.3,Credit Card,Pending
+ORD1069,2025-03-10,21.0,East,Furniture,Phone,3,3742.95,15.0,,UPI,Delivered
+ORD1487,2026-05-02,34.0,East,Electronics,Phone,2,,5.0,4.1,UPI,Returned
+ORD1168,2025-06-17,26.0,West,Furniture,Phone,6,2763.13,0.0,,UPI,Returned
+ORD1393,2026-01-28,35.0,East,Groceries,Phone,5,2394.33,10.0,2.4,Cash,Delivered
+ORD1219,2025-08-07,39.0,North,Groceries,Store,3,3637.34,15.0,4.8,UPI,Delivered
+ORD1043,2025-02-12,51.0,,Furniture,Online,6,2816.56,0.0,3.5,Credit Card,Delivered
+ORD1367,2026-01-02,40.0,West,Furniture,Online,3,121.1,10.0,2.1,UPI,Returned
+ORD1346,2025-12-12,30.0,North,Groceries,Store,2,3438.51,10.0,1.3,Credit Card,Delivered
+ORD1073,2025-03-14,40.0,South,Groceries,Phone,3,126.82,15.0,2.1,UPI,Delivered
+ORD1024,2025-01-24,62.0,West,Groceries,Online,5,2965.29,0.0,2.0,Credit Card,Returned
+ORD1399,2026-02-03,31.0,North,Electronics,Phone,2,4547.26,5.0,,Cash,Pending
+ORD1186,2025-07-05,39.0,West,,Store,3,,0.0,1.7,Debit Card,Pending
+ORD1349,2025-12-15,26.0,West,Clothing,Store,2,4078.74,15.0,1.4,Credit Card,Pending
+ORD1104,2025-04-14,18.0,North,Electronics,Online,1,1588.6,15.0,4.7,Credit Card,Pending
+ORD1408,2026-02-12,24.0,North,Groceries,Online,5,4248.69,20.0,2.2,Cash,Returned
+ORD1212,2025-07-31,52.0,East,Groceries,Store,6,2748.34,20.0,2.8,UPI,Returned
+ORD1068,2025-03-09,35.0,North,Clothing,Store,150,230.01,0.0,4.9,UPI,Pending
+ORD1026,2025-01-26,48.0,South,Electronics,Online,4,1673.32,5.0,2.6,UPI,Delivered
+ORD1197,2025-07-16,34.0,,Clothing,Store,3,4571.0,5.0,1.3,Cash,Delivered
+ORD1176,2025-06-25,40.0,East,Furniture,Phone,6,2018.38,10.0,3.3,UPI,Delivered
